@@ -1,0 +1,81 @@
+{
+  "configuration": {
+    "report_correct": "9/16",
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+    ],
+    "steps": [
+      0,
+      128,
+      512,
+      1024,
+      2048
+    ],
+    "learning_rate": 0.5,
+    "held_out_episodes_per_seed": 4096
+  },
+  "references": {
+    "fixed_boolean_write": "7/8",
+    "optimum": "57/64",
+    "copy": "25/32",
+    "parity": "25/32",
+    "public": "3/4",
+    "parity_bits": 0.48878746698906106,
+    "best_accuracy_bits": 0.31794106363922714,
+    "qubit_both_projective_signed_reads": 0.8535965463322923
+  },
+  "learning": {
+    "task_score": {
+      "exact_accuracy": {
+        "0": 0.640625,
+        "128": 0.7566223703536995,
+        "512": 0.8413751190419677,
+        "1024": 0.8713525923113816,
+        "2048": 0.8820099968764382
+      },
+      "initial_variance": 0.158172607421875,
+      "final_variance": 0.006479591921444816,
+      "retention": 0.9827699937528763,
+      "sampled_test": 0.881805419921875,
+      "sampled_retention": 0.98382568359375,
+      "sampled_test_across_seed_sd": 0.004029509133630352
+    },
+    "public_baseline": {
+      "exact_accuracy": {
+        "0": 0.640625,
+        "128": 0.74323584670975,
+        "512": 0.8479795682090737,
+        "1024": 0.8713482246388706,
+        "2048": 0.8829529151280792
+      },
+      "initial_variance": 0.060516357421875,
+      "final_variance": 0.0053073561921056925,
+      "retention": 0.9846558302561583,
+      "sampled_test": 0.88250732421875,
+      "sampled_retention": 0.98486328125,
+      "sampled_test_across_seed_sd": 0.004470888432167585
+    },
+    "expected_score": {
+      "exact_accuracy": {
+        "0": 0.640625,
+        "128": 0.7471472076589214,
+        "512": 0.8490251896830209,
+        "1024": 0.8717692926410959,
+        "2048": 0.8818561493347985
+      },
+      "initial_variance": 0.029266357421875,
+      "final_variance": 0.0001424360702199115,
+      "retention": 0.9824622986695971,
+      "sampled_test": 0.8812255859375,
+      "sampled_retention": 0.982818603515625,
+      "sampled_test_across_seed_sd": 0.004545026610406112
+    }
+  }
+}

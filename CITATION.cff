@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this research archive, please cite it as below and identify the version or commit used."
+title: "Learning and Readout Limits in Stochastic Quantum Spiking Neural Networks"
+abstract: "An exploratory investigation of memory, classical equivalence and temporal credit assignment, with exact finite-memory results and synthetic recurrent-spiking experiments."
+type: software
+authors:
+  - family-names: Ferrari
+    given-names: Pietro
+    website: "https://github.com/pietroferrari08"
+version: "1.0.0-rc.1"
+keywords:
+  - stochastic spiking neural networks
+  - quantum instruments
+  - classical equivalence
+  - temporal credit assignment
+  - single-shot readout
